@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+.page-header,
+.container {
+    max-width: 720px;
+    margin: 0 auto 20px;
+}
+
+.page-header {
+    border-bottom: 2px solid #1a3c6e;
+    padding-bottom: 10px;
+}
+
+.page-header h1 {
+    margin: 0 0 6px;
+    color: #1a3c6e;
+    font-size: 24px;
+}
+
+.author {
+    margin: 0;
+    font-style: italic;
+    color: #555;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #d8dee6;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+h2 {
+    margin: 0 0 16px;
+    font-size: 18px;
+    color: #2c3e50;
+}
+
+.vote-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    cursor: pointer;
+}
+
+.option-row:hover {
+    border-color: #2563eb;
+    background-color: #eff6ff;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-secondary {
+    background-color: #ffffff;
+    color: #1a3c6e;
+    border: 1px solid #1a3c6e;
+}
+
+.btn-secondary:hover {
+    background-color: #e8f0fe;
+}
+
+.notice {
+    padding: 10px 14px;
+    border-radius: 6px;
+    background-color: #dcfce7;
+    border: 1px solid #22c55e;
+    color: #166534;
+    margin: 0 0 14px;
+}
+
+.total {
+    margin: 0 0 14px;
+    font-size: 15px;
+}
+
+.results-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.result-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.bar-track {
+    width: 100%;
+    height: 16px;
+    background-color: #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background-color: #2563eb;
+    transition: width 0.3s ease;
+}
